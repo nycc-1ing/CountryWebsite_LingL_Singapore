@@ -1,1 +1,53 @@
-<p>hi</p>
+<!DOCTYPE html>
+<!-- WD Lesson 2.8: 
+     How can we use flexbox to create a web page layout? -->
+
+<!-- Resources 
+     https://www.w3schools.com/css/css_website_layout.asp
+     https://www.w3schools.com/css/css3_flexbox.asp
+-->
+<html>
+  <head>
+    <title>Singapore</title>
+    <link href="style.css" rel="stylesheet" type="text/css" />
+    <style>
+    body{
+        background-color: rgba(255, 255, 255, 0.425);
+      } 
+  </style>
+  </head>
+
+  <body>
+    <script src="script.js"></script>
+    
+    <nav class="container">
+      <a href="index.html">Home</a>
+      <a href="food.html">Food</a>
+      <a href="culture.html">Culture</a>
+      <a href="landmarks.html">Landmarks</a>
+    </nav>
+    
+    <div id="banner" class="container column center">
+      <h1>Singapore</h1>
+    </div>
+   
+    <div id="main" class="container">
+      
+      <div id="body" class="container column">
+        <img src="singaporeflag.webp" width="300px">
+        
+      </div>
+      
+      <div id="links" class="container column">
+        <img src="" width="100px">
+        <img src="" width="100px">
+        <img src="" width="100px">
+      </div>
+    </div>
+    
+    <div id="footer" class="container">
+      Ling Lin | Grade 10 | PD 5
+    </div>
+
+  </body>
+</html>
