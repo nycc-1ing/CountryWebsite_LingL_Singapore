@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<!-- WD Lesson 2.8: 
+     How can we use flexbox to create a web page layout? -->
+
+<!-- Resources 
+     https://www.w3schools.com/css/css_website_layout.asp
+     https://www.w3schools.com/css/css3_flexbox.asp
+-->
+<html>
+  <head>
+    <title>Singapore</title>
+    <link href="style.css" rel="stylesheet" type="text/css" />
+    <style>
+    body{
+        background-color: rgba(255, 255, 255, 0.425);
+      } 
+  </style>
+  </head>
+
+  <body>
+    <script src="script.js"></script>
+    
+    <nav class="container">
+      <a href="index.html"> ⌯✈︎ Home</a>
+      <a href="food.html"> 🐼🥢🥠Food</a>
+      <a href="culture.html"> 🏮🐉 Culture</a>
+      <a href="landmarks.html"> 🏙️ Landmarks</a>
+      <a href="gallery.html"> 🦁 Gallery</a>
+    </nav>
+    
+    <div id="banner" class="container center">
+      <h1>Food (๑ᵔ⤙ᵔ๑)</h1>
+    </div>
+   
+    <div id="main" class="container">
+
+    <div id="body" class="container column">
+        <h3>Laksa</h3>
+        <img src="food.jpg" width="200px">
+        <p>Laksa is a popular spicy noodle dish, with a blend of Chinese and Malay flavors in Southeast Asia. It is basically a bowl of noodles (most commonly rice noodles or thick noodles) with toppings such as chicken, prawns, or fish. Laksa comes in different variations, it could either be prepared with a spicy rich coconut curry soup or a broth seasoned with sour ingredients.</p>
+        <h3>Bak Kut Teh</h3>
+        <img src="food1.jpg" width="200px">
+        <p>Bak Kut Teh is a pork rib dish that is popularly served in both Malaysia and Singapore. </p>
+        <h3>Hokkien Mee</h3>
+        <img src="food2.jpg" width="200px">
+      </div>
+
+    <div id="body" class="container column">
+      </div>
+    </div>
+
+    <div id="footer" class="container center">
+      Ling Lin | Grade 10 | PD 5
+    </div>
+
+  </body>
+</html>
