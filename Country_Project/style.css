@@ -48,6 +48,52 @@ a{
   background-color: rgb(196, 2, 2);
 }
 
+.pictures{
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  border: solid 1px rgb(119, 37, 37);
+  border-radius: 5px;
+  margin: 10px;
+  flex: 1;
+  background-color: rgb(196, 2, 2);
+}
+
+.pictures img{
+  height: 400px;
+  width: 500px;
+  padding: 12px;
+} 
+
+.photos{
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  border: solid 1px rgb(119, 37, 37);
+  border-radius: 5px;
+  margin: 10px;
+  flex: 1;
+  background-color: rgb(192, 2, 2);
+}
+
+.photos img{
+  height: 500px;
+  width: 450px;
+  padding: 12px;
+} 
+
+.photos p{
+  color:white
+}
+
+.photos h3{
+  color:white 
+}
+
 .image img{
   height: 400px;
   width: 500px;
