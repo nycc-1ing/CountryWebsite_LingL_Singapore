@@ -22,6 +22,7 @@ a{
   justify-content: center;
 }
 
+/* food */
 .images{
   display: flex;
   text-align: center;
@@ -35,6 +36,21 @@ a{
   background-color: rgb(196, 2, 2);
 }
 
+.images img{
+  height: 400px;
+  width: 300px;
+  padding: 12px;
+}
+
+.images p{
+  color:white
+}
+
+.images h3{
+  color:white 
+}
+
+/* landmarks */
 .image{
   display: flex;
   text-align: center;
@@ -48,6 +64,21 @@ a{
   background-color: rgb(196, 2, 2);
 }
 
+.image img{
+  height: 400px;
+  width: 500px;
+  padding: 12px;
+} 
+
+.image p{
+  color:white
+}
+
+.image h3{
+  color:white 
+}
+
+/* gallery */ 
 .pictures{
   display: flex;
   text-align: center;
@@ -62,11 +93,12 @@ a{
 }
 
 .pictures img{
-  height: 400px;
-  width: 500px;
+  height: 500px;
+  width: 350px;
   padding: 12px;
 } 
 
+/* culture */
 .photos{
   display: flex;
   text-align: center;
@@ -91,34 +123,6 @@ a{
 }
 
 .photos h3{
-  color:white 
-}
-
-.image img{
-  height: 400px;
-  width: 500px;
-  padding: 12px;
-} 
-
-.images img{
-  height: 400px;
-  width: 300px;
-  padding: 12px;
-}
-
-.images p{
-  color:white
-}
-
-.image p{
-  color:white
-}
-
-.images h3{
-  color:white 
-}
-
-.image h3{
   color:white 
 }
 
